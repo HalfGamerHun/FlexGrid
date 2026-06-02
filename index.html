@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexGrid - Modular Desk Storage</title>
+    <link rel="icon" href="Cím.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-grid">
+            <div class="logo-section">
+                <img src="Cím.png" alt="FlexGrid Logo" class="logo-img">
+                <div>
+                    <div class="brand-name">FlexGrid</div>
+                    <div class="slogan">Organize Your Way</div>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><button id="cart-btn">Cart (<span id="cart-count">0</span>)</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Modular Desk Storage Solutions</h2>
+            <p>Customize your workspace with our flexible, modular storage system.</p>
+            <a href="#products" class="btn">Explore Products</a>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Our Product</h2>
+            <div class="product-detail">
+                <img src="beige_product.png" alt="FlexGrid Modular Desk Storage" id="product-image">
+                <div class="product-info">
+                    <h3>FlexGrid Modular Desk Storage</h3>
+                    <p>$50.00</p>
+                    <div class="color-selection">
+                        <h4>Choose Color:</h4>
+                        <div class="colors">
+                            <label>
+                                <input type="radio" name="color" value="white" checked data-image="beige_product.png">
+                                <img src="beige_product.png" alt="White">
+                                <span>White</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="color" value="black" data-image="black_product.png">
+                                <img src="black_product.png" alt="Black">
+                                <span>Black</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="color" value="blue" data-image="blue_product.png">
+                                <img src="blue_product.png" alt="Blue">
+                                <span>Blue</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="color" value="green" data-image="green_product.png">
+                                <img src="green_product.png" alt="Green">
+                                <span>Green</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="color" value="pink" data-image="pink_product.png">
+                                <img src="pink_product.png" alt="Pink">
+                                <span>Pink</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="color-guide">
+                        <img src="colors.png" alt="Available colors">
+                        <p>Preview the full color range of FlexGrid modules.</p>
+                    </div>
+                    <button class="add-to-cart" data-product="FlexGrid Modular Desk Storage" data-price="50">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Why Choose FlexGrid?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <img src="single.png" alt="Modular Design">
+                    <h3>Modular Design</h3>
+                    <p>Mix and match components to fit your space perfectly.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="black.png" alt="Durable Materials">
+                    <h3>Durable Materials</h3>
+                    <p>Built to last with high-quality, eco-friendly materials.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="pink.png" alt="Easy Assembly">
+                    <h3>Easy Assembly</h3>
+                    <p>Simple to assemble with no tools required.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Product Gallery</h2>
+            <div class="gallery-grid">
+                <img src="beige_product.png" alt="White FlexGrid">
+                <img src="black_product.png" alt="Black FlexGrid">
+                <img src="blue_product.png" alt="Blue FlexGrid">
+                <img src="green_product.png" alt="Green FlexGrid">
+                <img src="pink_product.png" alt="Pink FlexGrid">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2>About FlexGrid</h2>
+                <p>FlexGrid helps professionals organize their desks with a premium modular system that feels personal, polished, and practical. Every piece is designed to keep your essentials visible, your workspace neat, and your day moving forward.</p>
+                <div class="about-cards">
+                    <div class="about-card">
+                        <h3>Designed for real work</h3>
+                        <p>Flexible storage modules that adapt to your workflow, not the other way around.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Modern aesthetics</h3>
+                        <p>Clean lines and smart finishes create a desk setup that looks as good as it performs.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Quality built in</h3>
+                        <p>Durable materials and thoughtful craftsmanship make FlexGrid a long-lasting desk companion.</p>
+                    </div>
+                </div>
+                <a href="#products" class="btn btn-alt">Shop FlexGrid</a>
+            </div>
+            <div class="about-image">
+                <img src="single.png" alt="FlexGrid workspace" />
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Email: info@flexgrid.com</p>
+            <p>Phone: (123) 456-7890</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="Cím.png" alt="FlexGrid logo" class="footer-logo">
+                <div>
+                    <p class="footer-title">FlexGrid</p>
+                    <p class="footer-tagline">Organize Your Way</p>
+                </div>
+            </div>
+            <p>&copy; 2023 FlexGrid. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <p class="cart-subtitle">Review your selection and proceed to secure checkout.</p>
+            <div id="cart-items"></div>
+            <p>Total: $<span id="cart-total">0</span></p>
+            <button id="checkout-btn" class="btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content checkout-modal-content">
+            <span class="close">&times;</span>
+            <h2>Checkout</h2>
+            <div id="checkout-summary" class="checkout-summary">
+                <img src="beige_product.png" alt="Selected product" id="checkout-image">
+                <div>
+                    <p class="summary-product">FlexGrid Modular Desk Storage (white)</p>
+                    <p class="summary-price">$50.00</p>
+                    <p class="summary-note">Selected product preview and selected color.</p>
+                </div>
+            </div>
+            <div id="checkout-error" class="checkout-error"></div>
+            <div class="checkout-body">
+                <div class="checkout-order">
+                    <h3>Order Summary</h3>
+                    <div id="checkout-items" class="checkout-items"></div>
+                    <div class="checkout-total">Total: <span id="checkout-total">$50.00</span></div>
+                </div>
+                <form id="checkout-form" class="checkout-form">
+                    <div class="checkout-form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="checkout-form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="checkout-form-group">
+                        <label for="address">Address:</label>
+                        <textarea id="address" required></textarea>
+                    </div>
+                    <div class="checkout-form-group">
+                        <label for="card">Card Number:</label>
+                        <input type="text" id="card" placeholder="1234 5678 9012 3456" required>
+                        <small class="field-note">Enter 16 digits without spaces.</small>
+                    </div>
+                    <button type="submit" class="btn btn-checkout">Complete Purchase</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Purchase Successful!</h2>
+            <p>Thank you for your purchase. You will receive a confirmation email shortly.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
